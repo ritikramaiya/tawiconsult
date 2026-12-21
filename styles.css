@@ -436,3 +436,5 @@ p{text-wrap:pretty}
 
 .hero .hero-grid{padding-bottom:clamp(56px,7vw,96px)}
 .about .actions{margin-top:28px}
+
+.hero-photo{background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.03));outline:1px solid rgba(255,255,255,.14);outline-offset:-1px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
