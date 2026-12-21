@@ -234,18 +234,18 @@ textarea{min-height:150px;resize:vertical}
 .ft-stripes{display:grid;gap:5px;padding:0 0 5px;background:var(--paper)}
 .ft-stripes i{display:block;height:6px;background:#1570c9}
 .ft-stripes i+i{background:#b8ef7a}
-.ft-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.8fr) minmax(0,1.3fr);gap:clamp(32px,5vw,72px);padding-top:clamp(32px,4vw,44px);padding-bottom:clamp(32px,4vw,44px);align-items:start}
+.ft-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.8fr) minmax(0,1.3fr);gap:clamp(32px,5vw,72px);padding-top:28px;padding-bottom:28px;align-items:start}
 .ft-logo{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:10px 16px;text-decoration:none;color:#0a2b4d}
 .ft-logo svg{width:36px;height:36px}
 .ft-logo b{font:800 25px/1 var(--head);letter-spacing:-.04em}
 .ft-logo span{font-size:13px;color:#607184;border-left:1px solid #e2e9f0;padding-left:10px;margin-left:2px}
 .ft-tag{margin-top:14px;font:600 clamp(17px,1.6vw,19px)/1.45 var(--head);letter-spacing:-.01em;max-width:340px}
-.ft-nav ul{list-style:none;display:grid;gap:9px;margin:0;padding:0}
+.ft-nav ul{list-style:none;display:grid;gap:6px;margin:0;padding:0}
 .ft-nav a{color:#fff;text-decoration:none;font-weight:700;font-size:16px}
 .ft-nav a:hover{color:var(--lime)}
-.ft-card{background:#fff;color:#0b1b2c;border-radius:16px;padding:18px 20px}
-.ft-card h2{font:700 13px var(--body);letter-spacing:.12em;text-transform:uppercase;color:#1570c9;margin-bottom:12px}
-.ft-card ul{list-style:none;display:grid;gap:10px;margin:0 0 14px;padding:0}
+.ft-card{background:#fff;color:#0b1b2c;border-radius:14px;padding:14px 18px}
+.ft-card h2{font:700 13px var(--body);letter-spacing:.12em;text-transform:uppercase;color:#1570c9;margin-bottom:8px}
+.ft-card ul{list-style:none;display:grid;gap:8px;margin:0;padding:0}
 .ft-card li{display:flex;gap:12px;align-items:center}
 .ft-ic{flex:none;width:32px;height:32px;border-radius:9px;background:#eaf3fc;color:#1570c9;display:grid;place-items:center}
 .ft-ic svg{width:16px;height:16px}
@@ -254,7 +254,7 @@ textarea{min-height:150px;resize:vertical}
 .ft-card li a:hover{color:var(--blue)}
 .ft-btn{display:flex;align-items:center;justify-content:center;gap:10px;background:#0a2b4d;color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:11px}
 .ft-btn svg{width:16px;height:16px}.ft-btn:hover{background:var(--blue-d)}
-.ft-bottom{background:#0a2b4d;padding:14px 0;font-size:14.5px;color:#c7d6e6}
+.ft-bottom{background:#0a2b4d;padding:10px 0;font-size:14.5px;color:#c7d6e6}
 
 .wa{position:fixed;right:20px;bottom:20px;z-index:50;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .wa svg{width:30px;height:30px;fill:#fff}
