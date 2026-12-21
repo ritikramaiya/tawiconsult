@@ -239,7 +239,7 @@ textarea{min-height:150px;resize:vertical}
 .ft-logo svg{width:44px;height:44px}
 .ft-logo b{font:800 30px/1 var(--head);letter-spacing:-.04em}
 .ft-logo span{font-size:13px;color:#607184;border-left:1px solid #e2e9f0;padding-left:10px;margin-left:2px}
-.ft-tag{margin-top:22px;font:700 clamp(20px,2vw,24px)/1.25 var(--head);letter-spacing:-.02em;max-width:300px}
+.ft-tag{margin-top:22px;font:600 clamp(17px,1.6vw,19px)/1.45 var(--head);letter-spacing:-.01em;max-width:340px}
 .ft-nav ul{list-style:none;display:grid;gap:16px;margin:0;padding:0}
 .ft-nav a{color:#fff;text-decoration:none;font-weight:700;font-size:18px}
 .ft-nav a:hover{color:var(--lime)}
