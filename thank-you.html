@@ -2,6 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<style id="gate-css">html.locked body>*:not(#gate){display:none!important}#gate{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:24px;background:#0a2b4d;font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}#gate form{width:100%;max-width:380px;background:#fff;border-radius:18px;padding:30px 26px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);text-align:center}#gate h1{font-size:22px;margin:0 0 6px;color:#0b1b2c}#gate p{margin:0 0 20px;color:#607184;font-size:15px}#gate input{width:100%;box-sizing:border-box;padding:13px 14px;border:1.5px solid #e2e9f0;border-radius:10px;font-size:16px;margin-bottom:12px}#gate input:focus{outline:none;border-color:#1570c9}#gate button{width:100%;padding:13px;border:0;border-radius:10px;background:#1570c9;color:#fff;font-weight:700;font-size:16px;cursor:pointer}#gate .err{color:#c62828;font-size:14px;margin:10px 0 0;min-height:18px}#gate a{display:inline-block;margin-top:16px;color:#1570c9;font-size:14px;text-decoration:none}</style>
+<script>
+(function(){var H="89d3a6eb528088c260835ffc8c28da18544c5af54472ded1d85527c997778ebe",d=document.documentElement;var ok=false;try{ok=sessionStorage.getItem("tawi-ok")===H}catch(e){}
+if(ok)return;d.classList.add("locked");
+document.addEventListener("DOMContentLoaded",function(){var g=document.createElement("div");g.id="gate";
+g.innerHTML='<form><h1>This page is locked</h1><p>Enter the password to view it.</p><input type="password" autocomplete="current-password" aria-label="Password" required><button type="submit">Unlock</button><div class="err" role="alert"></div><a href="index.html">\u2190 Back to home page</a></form>';
+document.body.appendChild(g);var f=g.querySelector("form"),i=g.querySelector("input"),e=g.querySelector(".err");i.focus();
+f.addEventListener("submit",function(ev){ev.preventDefault();crypto.subtle.digest("SHA-256",new TextEncoder().encode(i.value)).then(function(b){var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("");
+if(h===H){try{sessionStorage.setItem("tawi-ok",H)}catch(_){}d.classList.remove("locked");g.remove()}else{e.textContent="Wrong password. Please try again.";i.value="";i.focus()}})})})})();
+</script>
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thank you | Tawi Consult</title>
 <meta name="claude:search" content="Website for Tawi Consult, a Dar es Salaam research, monitoring and evaluation consultancy. Visitors read about its services, impact figures, values and projects, and send an enquiry. Deep blue opening section with an illustrated tree over hills, white sections with service cards and project listings.">
