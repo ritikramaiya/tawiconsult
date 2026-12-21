@@ -49,11 +49,11 @@
     });
   });
 
-  // count-up figures: 0 to the value in 4 seconds, once, when they come into view
+  // count-up figures: 0 to the value in 3 seconds, once, when they come into view
   const counters = document.querySelectorAll('[data-count]');
   const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (counters.length && !reduce && 'IntersectionObserver' in window) {
-    const DURATION = 4000;
+  if (counters.length && 'IntersectionObserver' in window) {
+    const DURATION = 3000;
     const show = (el, n) => {
       el.textContent = (el.dataset.prefix || '') + n + (el.dataset.suffix || '');
     };
