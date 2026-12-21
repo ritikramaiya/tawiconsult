@@ -407,3 +407,14 @@ p{text-wrap:pretty}
 .cp-dot{width:34px;height:34px;border-width:2px;margin-bottom:12px;font-size:13px}.cp-dot svg{width:16px;height:16px}
 .cp h3{font-size:13px}.cp p{font-size:11px;line-height:1.4;hyphens:auto;-webkit-hyphens:auto}
 }
+
+/* who we work with */
+.who{border-radius:var(--r);padding:clamp(26px,3vw,38px);background:var(--deep);color:#fff}
+.who h3{font-size:22px;margin-bottom:8px;color:#fff}
+.who>p{color:#a9c3de;margin-bottom:22px}
+.who ul{list-style:none;display:grid;gap:12px;margin:0;padding:0}
+.who li{display:grid;gap:2px;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.07);border-left:4px solid var(--lime)}
+.who li b{font-size:16px}.who li span{color:#a9c3de;font-size:14.5px}
+
+.hero .hero-grid{padding-bottom:clamp(56px,7vw,96px)}
+.about .actions{margin-top:28px}
