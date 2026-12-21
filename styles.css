@@ -382,3 +382,28 @@ p{text-wrap:pretty}
 @media (prefers-reduced-motion:reduce){.f1,.f2{animation:none}}
 .hero-photo,.values-photo{background:linear-gradient(150deg,#1b5d9c,#0a2b4d)}
 .hero-photo img,.values-photo img,.impact-bg{color:transparent}
+
+/* checkpoint history */
+.cp-track{position:relative;margin-top:44px}
+.cp-rail{position:absolute;left:10%;right:10%;top:62px;height:4px;border-radius:4px;background:var(--line)}
+.cp-fill{display:block;height:100%;width:0;border-radius:4px;background:linear-gradient(90deg,var(--blue),var(--lime));transition:width 1s ease}
+.cp-list{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;position:relative;margin:0;padding:0}
+.cp{text-align:center;padding:0 4px}
+.cp time{display:block;font:700 26px/1 var(--head);letter-spacing:-.03em;color:var(--muted);margin-bottom:14px;transition:color .4s}
+.cp-dot{position:relative;width:48px;height:48px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:3px solid var(--line);color:var(--muted);font-weight:800;transition:background .4s,border-color .4s,color .4s,transform .4s}
+.cp-dot svg{width:22px;height:22px;display:none}
+.cp h3{font-size:18px;margin-bottom:6px}
+.cp p{color:var(--ink-2);font-size:15px;line-height:1.5}
+.cp.on time,.cp.now time{color:var(--blue)}
+.cp.on .cp-dot{background:var(--blue);border-color:var(--blue);color:#fff}
+.cp.on .cp-dot b{display:none}.cp.on .cp-dot svg{display:block}
+.cp.now .cp-dot{background:var(--lime);border-color:var(--lime);color:var(--deep);transform:scale(1.12)}
+.cp.now .cp-dot::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid var(--lime);animation:cpPing 1.2s ease-out infinite}
+@keyframes cpPing{from{opacity:.9;transform:scale(.85)}to{opacity:0;transform:scale(1.35)}}
+@media(max-width:760px){
+.cp-list{gap:6px}.cp{padding:0}
+.cp-rail{top:40px}
+.cp time{font-size:15px;margin-bottom:10px}
+.cp-dot{width:34px;height:34px;border-width:2px;margin-bottom:12px;font-size:13px}.cp-dot svg{width:16px;height:16px}
+.cp h3{font-size:13px}.cp p{font-size:11px;line-height:1.4;hyphens:auto;-webkit-hyphens:auto}
+}
